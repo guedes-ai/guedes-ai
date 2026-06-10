@@ -3,7 +3,7 @@
 Estudante de Engenharia de Software, 3º período.
 Ainda explorando as áreas da programação pra descobrir o que mais curto.
 
-## 🛠️ Tecnologias que já estudei
+## 🛠️ Tecnologias que já utilizei
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
