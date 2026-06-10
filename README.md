@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou Pedro Guedes! 👋
 
-<!--
-**guedes-ai/guedes-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software, 3º período.
+Ainda explorando as áreas da programação pra descobrir o que mais curto.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias que já estudei
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+## 📂 Projetos
+
+- [Todo App](https://github.com/guedes-ai/Todo-app) — Lista de tarefas com React e Styled-Components
+- [Sistema Hospital em C](https://github.com/guedes-ai/Sistema-Hospital-em-C) — Sistema hospitalar em linguagem C
