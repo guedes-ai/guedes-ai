@@ -16,3 +16,4 @@ Ainda explorando as áreas da programação pra descobrir o que mais curto.
 
 - [Todo App](https://github.com/guedes-ai/Todo-app) — Lista de tarefas com React e Styled-Components
 - [Sistema Hospital em C](https://github.com/guedes-ai/Sistema-Hospital-em-C) — Sistema hospitalar em linguagem C
+- [SAQUA ON](https://github.com/guedes-ai/SAQUAON) — Guia das praias de Saquarema com React, TypeScript e Supabase (projeto em grupo da faculdade)
