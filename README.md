@@ -1,6 +1,6 @@
 # Olá, eu sou Pedro Guedes! 👋
 
-Estudante de Engenharia de Software, 3º período.
+Estudante de Engenharia de Software, 5º período.
 Ainda explorando as áreas da programação pra descobrir o que mais curto.
 
 ## 🛠️ Tecnologias que já utilizei
